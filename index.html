@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cup of Cake - Chapter View</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+<input type="checkbox" id="menu-toggle" class="menu-toggle">
+<label for="menu-toggle" class="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+</label>
+
+    <header class="header">
+        <div class="logo-container">
+            <img src="mama.png" alt="Cup of Cake Logo" class="nav-logo">
+            <h1 class="corp-name">Cup of Cake</h1>
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#" class="open-modal-link nav-link" data-modal-target="introduction-modal">Home</a></li>
+                <li><a href="#" class="open-modal-link nav-link" data-modal-target="about-us-modal">About Us</a></li>
+                <li><a href="#" class="open-modal-link nav-link" data-modal-target="products-modal">Products</a></li>
+                <li><a href="#" class="open-modal-link nav-link" data-modal-target="services-modal">Services</a></li>
+                <li><a href="#" class="open-modal-link nav-link" data-modal-target="why-choose-us-modal">Why Choose Us</a></li>
+                <li><a href="#" class="open-modal-link nav-link" data-modal-target="feedback-modal">Feedback</a></li>
+                <li><a href="#" class="open-modal-link nav-link" data-modal-target="contact-us-modal">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="header-action-button open-modal-link nav-link" data-modal-target="products-modal">Order Now</button>
+    </header>
+
+<main class="main-content-section">
+
+    <div class="video-text-banner">
+        
+        <video autoplay muted loop playsinline class="video-background-element">
+            <source src="wowww.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <div class="text-overlay-content">
+            <h2 class="overlay-title popup">Delicious and Nutritious</h2>
+            <p class="overlay-subtitle left">Experience the perfect blend of flavor and quality.</p>
+            
+            <a href="#" 
+               class="main-action-button right open-modal-link" 
+               data-modal-target="our-treats-modal">
+                See Our Treats
+            </a>
+        </div>
+    </div>
+</main> 
+    
+    <footer class="footer">
+        <p>&copy; 2024 Cup of Cake | Magdalena Corp. All rights reserved.</p>
+        <p>Developed by: Zaph Franz Matias and Richard Wynson Sibug</p>
+    </footer>
+
+    <div id="chapter-modal" class="modal">
+        <div class="modal-dialog">
+            <span class="close-btn chapter-close">&times;</span>
+            <div class="modal-content-container">
+
+                <div id="our-treats-modal" class="modal-content">
+                    <h2 class="modal-title popup">Our Best-Selling Treats <span><i class="fas fa-heart"></i></span></h2>
+                    <p class="section-description top">A look at two of our most loved cupcakes, perfect for any craving.</p>
+                    <div class="product-grid pop">
+                        <div class="product-item left">
+                            <div class="image-popup-trigger" data-img-src="chocolate.jpg" data-img-alt="Bitten Chocolate Chip Cupcake">
+                                <img src="chocolate.jpg" alt="Bitten Chocolate Chip Cupcake" class="product-image">
+                            </div>
+                            <h3> Chocolate Chip Delight</h3>
+                            <p>Moist vanilla cake loaded with melted chocolate chips and a rich chocolate frosting.</p>
+                        </div>
+                        <div class="product-item right">
+                            <div class="image-popup-trigger" data-img-src="chocolate1.jpg" data-img-alt="Banana Nut Muffins">
+                                <img src="chocolate1.jpg" alt="Banana Nut Muffins" class="product-image">
+                            </div>
+                            <h3> Classic Banana Nut</h3>
+                            <p>Our nutritious banana cupcake topped with crunchy walnuts and almonds.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="introduction-modal" class="modal-content">
+                    <h2 class="modal-title popup">Our Story <span><i class="fas fa-cookie-bite"></i></span></h2>
+                    <div class="section-body pop">
+                        <div class="text-block left">
+                            <p>Welcome to <strong>Cup of Cake!</strong> We are passionate about creating wholesome and delicious treats. Our signature <strong>Nutritious Banana Cupcakes with nuts and raisins</strong> are made for health-conscious individuals, busy professionals, and parents looking for guilt-free indulgence.</p>
+                            <p>We're proud to source <strong>fresh, flavorful bananas</strong> from local Montalban plantations, supporting our community and ensuring the <strong>highest quality</strong> in every bite. Experience the perfect blend of taste and nutrition.</p>
+                            
+                            <h3 class="top">Our Mission</h3>
+                            <p class="bottom">To deliver <strong>superior-quality banana cupcakes</strong> that offer a perfect balance of indulgence and health, made with locally sourced, fresh ingredients, and a commitment to customer delight.</p>
+                        </div>
+                        <div class="image-block right">
+                            <div class="image-popup-trigger" data-img-src="What's better than freshly baked cupcakes_….jpg" data-img-alt="Fresh bananas">
+                                <img src="What's better than freshly baked cupcakes_….jpg" alt="Fresh bananas" class="section-image">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="products-modal" class="modal-content">
+                    <h2 class="modal-title popup">Our Signature Cupcakes <span><i class="fas fa-cupcake"></i></span></h2>
+                    <p class="section-description top">Each cupcake is made with <strong>premium local bananas</strong>, blended perfectly with unique, delicious toppings.</p>
+                    <div class="product-grid pop">
+                        <div class="product-item left" data-details="High in fiber, proteins, and healthy fats. Contains walnuts, almonds, and pecans.">
+                            <div class="image-popup-trigger" data-img-src="Banana Nut Muffins.jpg" data-img-alt="Banana Cupcake with Nuts Flavor">
+                                <img src="Banana Nut Muffins.jpg" alt="Banana Cupcake with Nuts Flavor" class="product-image">
+                            </div>
+                            <h3> Nuts Flavor</h3>
+                            <p>Moist banana cupcake topped with crunchy nuts and almonds for a delightful texture. <span class="highlight"><strong>Best for energy boosters.</strong></span></p>
+                            <p class="product-specs"><strong>Price:</strong> ₱25.00 | <strong>Calories:</strong> Approx. 180 kcal</p>
+                            <button class="small-button">Order Now</button>
+                        </div>
+                        <div class="product-item top" data-details="Classic sweet indulgence with real semi-sweet chocolate chips. Contains antioxidants from dark chocolate.">
+                            <div class="image-popup-trigger" data-img-src="chocolate" data-img-alt="Banana Cupcake with Chocolate Chips Flavor">
+                                <img src="chocolate.jpg" alt="Banana Cupcake with Chocolate Chips Flavor" class="product-image">
+                            </div>
+                            <h3>Chocolate Chips Flavor</h3>
+                            <p>The classic combination of sweet banana and rich chocolate chips – a timeless favorite. <span class="highlight"><strong>The ultimate comfort food.</strong></span></p>
+                            <p class="product-specs"><strong>Price:</strong> ₱22.00 | <strong>Calories:</strong> Approx. 195 kcal</p>
+                            <button class="small-button">Order Now</button>
+                        </div>
+                        <div class="product-item right" data-details="Naturally sweetened with plump cheesecake flavor. Great source of iron and potassium.">
+                            <div class="image-popup-trigger" data-img-src="Why You’ll Love This Banana Nut Muffins This….jpg" data-img-alt="Banana Cupcake with Raisins Flavor">
+                                <img src="cheese.jpg" alt="Banana Cupcake with Raisins Flavor" class="product-image">
+                            </div>
+                            <h3>cheesecake flavor</h3>
+                            <p>Sweet baked into our fluffy banana cupcakes for a natural sweetness. <span class="highlight"><strong>Healthy and naturally sweet.</strong></span></p>
+                            <p class="product-specs"><strong>Price:</strong> ₱20.00 | <strong>Calories:</strong> Approx. 170 kcal</p>
+                            <button class="small-button">Order Now</button>
+                        </div>
+                    </div>
+                    <p class="location-info bottom">Located at <strong>IPIL Street, San Jose Rodriguez Rizal</strong> (near the oval, Montalban Sports Complex). We are open Mon-Sat, 9 AM - 6 PM.</p>
+                </div>
+
+                <div id="about-us-modal" class="modal-content">
+                    <h2 class="modal-title popup">About Magdalena Corp. <span><i class="fas fa-handshake"></i></span></h2>
+                    <div class="section-body reverse pop">
+                        <div class="text-block left">
+                            <p>Magdalena Corp. is a dedicated enterprise founded by the <strong>Grade 12 ABM MERCHANDISE Students</strong>. We are committed to crafting exceptional banana cupcakes that delight the senses.</p>
+                            <p>Our brand embodies <strong>indulgence and sweetness</strong>, reflected in every product we create. We believe in quality, community, and the joy of sharing delicious, wholesome treats.</p>
+                            
+                            <h3 class="top">Our Vision</h3>
+                            <p class="bottom">To be the <strong>leading provider of nutritious and locally-sourced baked goods</strong> in Montalban and the surrounding areas, recognized for our innovative flavors and corporate responsibility.</p>
+                        </div>
+                        <div class="image-block right">
+                            <div class="image-popup-trigger" data-img-src="mama.png" data-img-alt="Magdalena Corporation Team">
+                                <img src="mama.png" alt="Magdalena Corporation Team" class="section-image">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="services-modal" class="modal-content">
+                    <h2 class="modal-title popup">Our Services <span><i class="fas fa-shopping-basket"></i></span></h2>
+                    <p class="section-description top">We provide flexible options to make ordering your favorite treats <strong>easy and convenient</strong>.</p>
+                    <div class="services-container pop">
+                        <div class="service-card top">
+                            <i class="fas fa-store service-icon"></i>
+                            <h4>Retail Storefront</h4>
+                            <p>Visit us for a warm welcome and <strong>fresh cupcakes baked daily</strong>. Enjoy our tasting samples and see the passion firsthand!</p>
+                        </div>
+                        <div class="service-card top">
+                            <i class="fas fa-truck service-icon"></i>
+                            <h4>Online Ordering & Delivery</h4>
+                            <p>Conveniently order your favorite treats from home through our <strong>Facebook page</strong>. We offer reliable local delivery within Rodriguez, Rizal.</p>
+                        </div>
+                        <div class="service-card bottom">
+                            <i class="fas fa-handshake service-icon"></i>
+                            <h4>Local Partnerships</h4>
+                            <p>Collaborating with local establishments and schools to bring our cupcakes closer to you. Inquire about <strong>wholesale options!</strong></p>
+                        </div>
+                        <div class="service-card bottom">
+                            <i class="fas fa-share-alt service-icon"></i>
+                            <h4>Active Social Media</h4>
+                            <p>Stay connected on Facebook and Instagram for <strong>exclusive deals</strong>, new flavors, and easy order placement. Find us <strong>@CupofCakePH</strong>.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="why-choose-us-modal" class="modal-content">
+                    <h2 class="modal-title popup">Why Choose Cup of Cake? <span><i class="fas fa-star"></i></span></h2>
+                    <p class="section-description top">Our commitment to <strong>quality, nutrition, and affordability</strong> sets us apart. We ensure a wholesome, delightful experience every time.</p>
+                    <h3 class="top">Our Core Values (<span class="highlight"><strong>CUP OF CAKE</strong></span>)</h3>
+                    <div class="values-grid pop">
+                        <div class="value-item left"><strong>C - Creativity :</strong> <span class="highlight">Flavor innovation</span> and unique combinations for exciting treats.</div>
+                        <div class="value-item right"><strong>U - Unwavering Quality :</strong> <span class="highlight">Highest standards</span> from sourcing to baking.</div>
+                        <div class="value-item left"><strong>P - Passion :</strong> Driven by creating <span class="highlight">delightful treats</span> and happy customers.</div>
+                        <div class="value-item right"><strong>O - Openness :</strong> Welcoming <span class="highlight">feedback</span> to continuously improve our products and service.</div>
+                        <div class="value-item left"><strong>F - Freshness :</strong> Using only <span class="highlight">fresh ingredients</span> and baking daily for peak flavor.</div>
+                        <div class="value-item right"><strong>C - Customer-Centricity :</strong> <span class="highlight">Exceeding expectations</span> with every order.</div>
+                        <div class="value-item left"><strong>A - Authenticity :</strong> Crafting with <span class="highlight">integrity</span> and honest ingredients.</div>
+                        <div class="value-item right"><strong>K - Kindness :</strong> Spreading <span class="highlight">joy and connection</span> within our community.</div>
+                        <div class="value-item left"><strong>E - Excellence :</strong> Striving for the <span class="highlight">best in all aspects</span> of our business.</div>
+                    </div>
+                </div>
+
+                <div id="feedback-modal" class="modal-content">
+                    <h2 class="modal-title popup">Customer Feedback <span><i class="fas fa-comment-dots"></i></span></h2>
+                    <p class="section-description top">We value your opinion! Please share your thoughts on our cupcakes and service. Your input helps us <span class="highlight"><strong>grow and serve you better</strong></span>!</p>
+                    <div class="testimonials-grid pop">
+                        <div class="testimonial-item left">
+                            <p class="review-text"><i class="fas fa-quote-left"></i> Malasa siya unlike sa ibang cupcake na natikman ko <strong> super moist niya hawakan    </strong> So I recommend talaga yung product na to lalo na sa mga sweetooth na tao <i class="fas fa-quote-right"></i></p>
+                            <span class="reviewer-name">- Ella</span>
+                        </div>
+                        <div class="testimonial-item right">
+                           <p class="review-text"><i class="fas fa-quote-left"></i> Masarap siya as a cupcake na hindi mahilig sa sweet nabigyan nila ng prove na kaya kung kumain ng sweet ng marami also it is a Great service too. Highly recommend! <i class="fas fa-quote-right"></i></p>
+                            <span class="reviewer-name">- Camille</span>
+                        </div>
+                        <div class="testimonial-item left">
+                            <p class="review-text"><i class="fas fa-quote-left"></i> For  me nagustuhan ko the way na binalance nila yung tamis kase as not fan of a sweet na panindigan nila na masarap talaga at hindi super tamis <span class="highlight"> <strong> healthier than other treats</strong></span>. I appreciate the natural sweetness. <i class="fas fa-quote-right"></i></p>
+                            <span class="reviewer-name">- Nicole</span>
+                        </div>
+                    </div>
+                    <form id="feedback-form" class="feedback-form bottom">
+                        <label for="name">Your Name (Optional):</label>
+                        <input type="text" id="name" name="name" placeholder="E.g., Jane Doe">
+                        
+                        <label for="comment">Your Comment/Review (Required):</label>
+                        <textarea id="comment" name="comment" rows="6" required placeholder="Tell us what you loved or how we can improve!"></textarea>
+                        
+                        <label for="rating">Rating:</label>
+                        <select id="rating" name="rating">
+                            <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+                            <option value="4">⭐⭐⭐⭐ Good</option>
+                            <option value="3">⭐⭐⭐ Neutral</option>
+                            <option value="2">⭐⭐ Poor</option>
+                            <option value="1">⭐ Very Poor</option>
+                        </select>
+                        
+                        <button type="submit" class="main-action-button">Submit Feedback</button>
+                        
+                        <p id="form-message" class="hidden success-message">Thank you for your valuable feedback! We've received your comment.</p>
+                    </form>
+                </div>
+
+                <div id="contact-us-modal" class="modal-content">
+                    <h2 class="modal-title popup">Visit Us & Connect <span><i class="fas fa-map-marker-alt"></i></span></h2>
+                    <p class="section-description top">We look forward to hearing from you! Whether you have an inquiry or want to place a <span class="highlight"><strong>bulk order</strong></span>, reach out!</p>
+                    <div class="contact-details-grid pop">
+                        <div class="contact-item bottom">
+                            <i class="fa-brands fa-facebook-square contact-icon"></i>
+                            <h4>Facebook (Primary Contact)</h4>
+                            <p><a href="https://www.facebook.com/yourprofile" target="_blank"><strong>zaph franz matias</strong></a></p>
+                            <p><a href=" @richardwynson.sibugii" target="_blank"><strong> Richard Wynson Sibug</strong></a></p>
+                        </div>
+                        <div class="contact-item bottom">
+                            <i class="fa-solid fa-phone contact-icon"></i>
+                            <h4>Phone (For Urgent Orders)</h4>
+                            <p><a href="tel:0907414747"><strong>0907414747</strong></a></p>
+                        </div>
+                        <div class="contact-item bottom">
+                            <i class="fa-solid fa-envelope contact-icon"></i>
+                            <h4>Email (General Inquiry)</h4>
+                            <p><a href="mailto:onilmatiad@gmail.com"><strong>onilmatiad@gmail.com</strong></a></p>
+                        </div>
+                    </div>
+                    <p class="location-info bottom">Our physical store is open <strong>Monday to Saturday, 9:00 AM to 6:00 PM</strong>. Come and grab a fresh cupcake!</p>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+
+    <div id="image-modal" class="modal image-modal">
+        <span class="close-btn image-close">&times;</span>
+        <div class="image-modal-content">
+            <img id="modal-image" src="" alt="">
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const chapterModal = document.getElementById('chapter-modal');
+            const chapterCloseBtn = document.querySelector('.chapter-close');
+            const openModalLinks = document.querySelectorAll('.open-modal-link');
+            const modalContents = document.querySelectorAll('.modal-content');
+
+            const imageModal = document.getElementById('image-modal');
+            const imageCloseBtn = document.querySelector('.image-close');
+            const modalImage = document.getElementById('modal-image');
+            const imageTriggers = document.querySelectorAll('.image-popup-trigger');
+
+            const feedbackForm = document.getElementById('feedback-form');
+            const formMessage = document.getElementById('form-message');
+
+            const resetAnimations = (targetContent) => {
+                 if (targetContent) {
+                     const aniElements = targetContent.querySelectorAll(
+                         ".popup, .pop, .left, .right, .top, .bottom");
+                     
+                     aniElements.forEach(el => {
+                         el.style.animation = "none";
+                         void el.offsetWidth; 
+                         el.style.animation = ""; 
+                     });
+                 }
+            };
+            
+            const openChapterModal = (targetId) => {
+                modalContents.forEach(content => content.classList.remove('active'));
+                
+                const targetContent = document.getElementById(targetId);
+                if (targetContent) {
+                    targetContent.classList.add('active');
+                }
+
+                chapterModal.classList.add('visible');
+                document.body.classList.add('modal-open'); 
+                document.body.style.overflow = 'hidden'; 
+
+                resetAnimations(targetContent);
+            };
+
+            const closeChapterModal = () => {
+                chapterModal.classList.remove('visible');
+                document.body.classList.remove('modal-open');
+                document.body.style.overflow = ''; 
+            };
+
+            openModalLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const targetId = link.getAttribute('data-modal-target');
+                    openChapterModal(targetId);
+                });
+            });
+
+            chapterCloseBtn.addEventListener('click', closeChapterModal);
+            
+            window.addEventListener('click', (event) => {
+                if (event.target === chapterModal) {
+                    closeChapterModal();
+                }
+            });
+
+
+            const openImageModal = (src, alt) => {
+                modalImage.src = src;
+                modalImage.alt = alt;
+                imageModal.classList.add('visible');
+                document.body.classList.add('modal-open');
+            };
+
+            const closeImageModal = () => {
+                imageModal.classList.remove('visible');
+                if (!chapterModal.classList.contains('visible')) {
+                    document.body.classList.remove('modal-open');
+                }
+            };
+
+            imageTriggers.forEach(trigger => {
+                trigger.addEventListener('click', (e) => {
+                    e.stopPropagation(); 
+                    const src = trigger.getAttribute('data-img-src') || trigger.querySelector('img').src; 
+                    const alt = trigger.getAttribute('data-img-alt') || trigger.querySelector('img').alt; 
+                    openImageModal(src, alt);
+                });
+            });
+
+            imageCloseBtn.addEventListener('click', closeImageModal);
+            
+            imageModal.addEventListener('click', (event) => {
+                if (event.target === imageModal) {
+                    closeImageModal();
+                }
+            });
+
+
+            // --- FEEDBACK FORM LOGIC ---
+            feedbackForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const comment = document.getElementById('comment').value.trim();
+
+                if (comment === "") {
+                    alert("Please type your comment before submitting.");
+                    return;
+                }
+                
+                formMessage.classList.remove('hidden');
+                formMessage.style.opacity = 0;
+                formMessage.style.transition = 'opacity 0.5s';
+                setTimeout(() => { formMessage.style.opacity = 1; }, 10);
+                
+                feedbackForm.reset();
+
+                setTimeout(() => {
+                    formMessage.style.opacity = 0;
+                    setTimeout(() => { formMessage.classList.add('hidden'); }, 500);
+                }, 3000);
+            });
+        });
+    </script>
+</body>
+</html>
